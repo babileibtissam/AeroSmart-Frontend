@@ -1,0 +1,317 @@
+.flight-list-page {
+    min-height: 100vh;
+    background-color: #ffffff;
+  }
+  
+  .flight-list-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+  
+  /* En-tête de recherche */
+  .search-header {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e5e5e5;
+  }
+  
+  .search-info h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 0.5rem;
+  }
+  
+  .search-info p {
+    color: #666;
+    font-size: 0.9rem;
+  }
+  
+  .sort-options {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .sort-options label {
+    font-weight: 500;
+    color: #666;
+  }
+  
+  .sort-select {
+    padding: 0.5rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background: white;
+    font-size: 0.9rem;
+  }
+  
+  /* Conteneur des vols */
+  .flights-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  /* Carte de vol */
+  .flight-card {
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: all 0.2s ease;
+  }
+  
+  .flight-card:hover {
+    border-color: #3b82f6;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .flight-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: 1.5rem;
+  }
+  
+  .airline-info {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  
+  .airline-logo {
+    width: 40px;
+    height: 40px;
+    background: #3b82f6;
+    color: white;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 0.8rem;
+  }
+  
+  .airline-name {
+    font-weight: 600;
+    color: #1a1a1a;
+    font-size: 1rem;
+  }
+  
+  .flight-number {
+    color: #666;
+    font-size: 0.8rem;
+  }
+  
+  .flight-price {
+    text-align: right;
+  }
+  
+  .price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 0.25rem;
+  }
+  
+  .seats {
+    color: #666;
+    font-size: 0.8rem;
+  }
+  
+  /* Détails du vol */
+  .flight-details {
+    margin-bottom: 1.5rem;
+  }
+  
+  .route {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+  .departure, .arrival {
+    text-align: center;
+  }
+  
+  .time {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 0.25rem;
+  }
+  
+  .city {
+    font-weight: 500;
+    color: #1a1a1a;
+    margin-bottom: 0.25rem;
+  }
+  
+  .airport {
+    color: #666;
+    font-size: 0.8rem;
+  }
+  
+  .journey {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .duration {
+    font-size: 0.8rem;
+    color: #666;
+  }
+  
+  .line {
+    display: flex;
+    align-items: center;
+    width: 100%;
+  }
+  
+  .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #d1d5db;
+  }
+  
+  .dot.start {
+    background: #3b82f6;
+  }
+  
+  .line-between {
+    flex: 1;
+    height: 2px;
+    background: #d1d5db;
+    margin: 0 0.5rem;
+  }
+  
+  .type {
+    font-size: 0.8rem;
+    color: #10b981;
+    font-weight: 500;
+  }
+  
+  /* Actions */
+  .flight-actions {
+    text-align: center;
+  }
+  
+  .select-flight-btn {
+    background: #1a1a1a;
+    color: white;
+    border: none;
+    padding: 0.75rem 2rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-size: 0.95rem;
+  }
+  
+  .select-flight-btn:hover {
+    background: #333;
+  }
+  
+  /* Filtres */
+  .filters-sidebar {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 12px;
+    height: fit-content;
+    border: 1px solid #e5e5e5;
+  }
+  
+  .filter-group {
+    margin-bottom: 2rem;
+  }
+  
+  .filter-group h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 1rem;
+  }
+  
+  .filter-option {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+    color: #666;
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+  
+  .filter-option input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+  }
+  
+  /* Responsive */
+  @media (max-width: 968px) {
+    .flight-list-container {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+  
+    .filters-sidebar {
+      order: -1;
+    }
+  
+    .search-header {
+      flex-direction: column;
+      gap: 1rem;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .flight-list-container {
+      padding: 0 16px;
+    }
+  
+    .flight-header {
+      flex-direction: column;
+      gap: 1rem;
+      align-items: start;
+    }
+  
+    .flight-price {
+      text-align: left;
+    }
+  
+    .route {
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      text-align: center;
+    }
+  
+    .journey {
+      flex-direction: row;
+      justify-content: center;
+      gap: 1rem;
+    }
+  
+    .line {
+      width: auto;
+      flex: 1;
+    }
+  }
+  
+  .nav-links .active {
+    color: #1a1a1a;
+    font-weight: 600;
+  }
